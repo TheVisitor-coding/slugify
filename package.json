@@ -1,0 +1,19 @@
+{
+  "name": "@matteorossiroy/slugify",
+  "version": "1.0.0",
+  "description": "Javascript Library to slugify string",
+  "keywords": [
+    "slugify",
+    "string"
+  ],
+  "license": "MIT",
+  "author": "Matteo ROSSI",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
